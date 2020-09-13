@@ -1,6 +1,6 @@
 ## Maintenance
 * [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-bfg-repo-cleaner/19948)
-* [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
+* [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu/comments/is7u0m/call_for_testing_bfg_repocleaner/)
 
 ## Call for testing: BFG Repo-Cleaner
 I would like to announce a call of testing for the BFG Repo-Cleaner snap.  [BFG Repo-Cleaner](https://rtyley.github.io/bfg-repo-cleaner/) is a simpler, faster alternative to [ `git-filter-branch` ](http://git-scm.com/docs/git-filter-branch) for cleansing bad data out of your Git repository history.
